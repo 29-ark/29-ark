@@ -59,6 +59,13 @@ My current work centres on **retrieval-augmented generation (RAG)** and on the *
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+## GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=29-ark&show_icons=true&hide_border=true" alt="GitHub stats" height="160">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=29-ark&layout=compact&hide_border=true" alt="Top languages" height="160">
+</p>
+
 ## Collaboration
 
 I am open to collaboration on applied AI, RAG and LLM reliability, and to supervising student projects in these areas. Please reach out through a GitHub issue on any of my repositories.
