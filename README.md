@@ -7,24 +7,42 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Applied%20AI%20%26%20RAG-0A66C2?style=flat-square" alt="Focus: Applied AI and RAG">
-  <img src="https://img.shields.io/badge/Teaching-CSE%20Undergraduate-2E7D32?style=flat-square" alt="Teaching: CSE undergraduate">
-  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <a href="https://www.linkedin.com/in/anjush-r-k-07525721"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Focus-LLMs%20%26%20RAG-0A66C2?style=flat-square" alt="Focus: LLMs and RAG">
+  <img src="https://img.shields.io/badge/M.Tech-AI%20%26%20Software%20Engineering-2E7D32?style=flat-square" alt="M.Tech in AI and Software Engineering">
 </p>
 
 ---
 
 ## About
 
-I teach core computer science and applied AI to undergraduate engineering students, with an emphasis on turning theory into hands-on lab work. I mentor student mini projects and help students develop their work into conference papers.
+I am an educator and AI practitioner with an M.Tech in AI and Software Engineering from Cochin University of Science and Technology (CUSAT). I teach core computer science and applied AI to undergraduate engineering students, with an emphasis on turning theory into hands-on lab work, and I mentor student projects through to conference papers.
 
-My current work centres on **retrieval-augmented generation (RAG)** and on the **reliability and security of LLM-based systems**.
+My research centres on **large language models for code generation**, **retrieval-augmented generation (RAG)**, and the **reliability and security of LLM-based systems**.
 
-## Research and technical interests
+## Research
 
-- Applied AI and deep learning for real-world problems
-- Retrieval-augmented generation and the reliability and security of LLM systems
+**Publication**
+
+- **Few-Shot Prompting and Feedback-Driven Learning for Context-Aware Code Generation** (2025). Submitted to *IEEE Transactions on Software Engineering*.
+
+**Research experience**
+
+- **Research intern, IIIT Kottayam** (2024): generative coding with LLMs and its evaluation, including fine-tuning models for code generation and prompt-engineering strategies to improve code quality.
+
+**Interests**
+
+- LLMs and RAG for context-aware code generation
+- Reliability and security of LLM systems
+- Deep learning and computer vision for real-world problems
 - Operating systems and systems programming
+
+## Education
+
+| Degree | Institution | Years |
+|---|---|---|
+| M.Tech, AI and Software Engineering | Cochin University of Science and Technology (CUSAT) | 2023 – 2025 |
+| B.Tech, Computer Science and Engineering | LBS College of Engineering, Kasaragod | 2018 – 2022 |
 
 ## Courses taught
 
@@ -39,7 +57,8 @@ My current work centres on **retrieval-augmented generation (RAG)** and on the *
 
 **Applied AI**
 
-- [**Plant Diseases Detector**](https://github.com/29-ark/Plant-Diseases-Detector-master): a CNN that classifies plant diseases from leaf images. *Python, TensorFlow, Jupyter*
+- **Generative Coding Using LLMs** (2025): a context-aware code generation system that combines LLMs with retrieval-augmented generation, with retrieval tuned for code quality and relevance. *LLMs, RAG, Python*
+- [**Plant Diseases Detector**](https://github.com/29-ark/Plant-Diseases-Detector-master) (2022): a CNN that classifies plant diseases from leaf images, using data augmentation and reaching over 90% accuracy across multiple species. *Python, TensorFlow, Jupyter*
 - [**Plant disease web app**](https://github.com/29-ark/webapphost): a Flask app that serves the trained model for image upload and prediction. *Flask, TensorFlow, OpenCV*
 
 **Teaching resources**
@@ -50,14 +69,30 @@ My current work centres on **retrieval-augmented generation (RAG)** and on the *
 
 ## Tools and technologies
 
+**AI and machine learning:** LLMs, RAG, Transformers, CNNs, RNNs and LSTMs, prompt engineering
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-000000?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## Certifications
+
+- Applied Accelerated AI, NPTEL (2024)
+- Deep Learning for Computer Vision, NPTEL (2023)
+- Architecting with Google Compute Engine (5-course specialization), Coursera (2021)
 
 ## GitHub stats
 
@@ -68,11 +103,4 @@ My current work centres on **retrieval-augmented generation (RAG)** and on the *
 
 ## Collaboration
 
-I am open to collaboration on applied AI, RAG and LLM reliability, and to supervising student projects in these areas. Please reach out through a GitHub issue on any of my repositories.
-
-<!--
-  Add your contact links here, for example:
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-ID)
-  [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=YOUR-ID)
-  [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/YOUR-ID)
--->
+I am open to collaboration on LLMs for code, RAG and LLM reliability, and to supervising student projects in these areas. The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/anjush-r-k-07525721).
