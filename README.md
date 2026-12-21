@@ -20,11 +20,6 @@ I am an educator and AI practitioner with an M.Tech in AI and Software Engineeri
 
 My research centres on **large language models for code generation**, **retrieval-augmented generation (RAG)**, and the **reliability and security of LLM-based systems**.
 
-## Research
-
-**Publication**
-
-- **Few-Shot Prompting and Feedback-Driven Learning for Context-Aware Code Generation** (2025). Submitted to *IEEE Transactions on Software Engineering*.
 
 **Research experience**
 
